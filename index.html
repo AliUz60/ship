@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ship 💘 - Uyum Testi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Login Modal -->
+  <div class="modal-overlay" id="login-modal">
+    <div class="modal-content">
+      <h2 class="result-title">Hoş Geldiniz!</h2>
+      <p class="result-message" style="margin-bottom: 20px;">Kullanıcı adınızı girin:</p>
+      <input type="text" id="username-input" placeholder="Kullanıcı adınız" class="input-group input" style="width: 100%; margin-bottom: 20px;">
+      <button type="button" class="ship-button" id="login-button" style="width: 100%;">
+        GİRİŞ YAP
+      </button>
+    </div>
+  </div>
+
+  <div class="container">
+    <header class="header">
+      <h1>Ship 💘</h1>
+      <p>İki ismi birleştir, uyumunu ölç!</p>
+    </header>
+
+    <form class="ship-form" id="ship-form">
+      <div class="ship-inputs">
+        <div class="input-group">
+          <label>İsim 1</label>
+          <input type="text" id="left-input" placeholder="İlk ismi girin" autocomplete="off">
+        </div>
+        
+        <div class="heart-icon">❤️</div>
+        
+        <div class="input-group">
+          <label>İsim 2</label>
+          <input type="text" id="right-input" placeholder="İkinci ismi girin" autocomplete="off">
+        </div>
+      </div>
+      
+      <button type="button" class="ship-button" id="ship-button">
+        SHIPLE 💘
+      </button>
+    </form>
+
+    <section class="ship-list-section">
+      <h2 class="section-title">Son Shipler</h2>
+      <div class="ship-list" id="ship-list">
+        <!-- Shipler buraya eklenecek -->
+      </div>
+    </section>
+  </div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+  
+  <!-- Firebase Config -->
+  <script src="firebase-config.js"></script>
+  
+  <!-- App Script -->
+  <script src="app.js"></script>
+</body>
+</html>
